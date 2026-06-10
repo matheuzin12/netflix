@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados!</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="img/logo.png" alt="" width="50px">
+        </div>
+        <nav>
+            <a href="#"> Início</a>
+            <a href="#"> Séries</a>
+            <a href="#"> Filmes</a>
+            <a href="#"> Minha lista</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="conteudo">
+            <p class="titulo"> Matheus e Alicia </p>
+            <p class="detalhes">
+              <span> 12 DE JUNHO - 3 TEMPORADAS</span> 
+              <span class="stars">
+                <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>               
+              </span>
+
+              <p class="descricao">
+                Eu te amo tanto que não consigo descrever com palavras o meu amor por você.
+                Queria te agradecer por cada momento junto, cada risada, cada carinho que você
+                me deu paixão, você o amor da minha vida e que estejamos juntos para sempre.
+                Não consigo saber o que seria da minha vida sem você.
+              </p>
+              <p class="descricao">EU TE AMO PAIXÃO!!! ❤️</p>
+              <div class="botoes">
+                <button id="continuar">
+                    <i class="fa-solid fa-play"></i> Continuar
+                </button>
+
+                <button id="favorito">
+                    <i class="fa-solid fa-star"></i> Favorito
+                </button>
+
+                <button id="musicaBtn">
+                    <i class="fa-solid fa-music"></i> Nossa Música
+                </button>
+                
+                <div id="mensagemEspecial" class="mensagem-especial">
+                    <h3 id="tituloMensagem"></h3>
+                    <p id="textoMensagem"></p>
+                </div>
+            </div>
+
+            </p>
+        </div>
+    </section>
+
+<section class="momentos">
+    <h2>Nossos Melhores Momentos:</h2>
+    <div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">
+        <img src="./img/aniversarioleticia.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/beijonatal.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/caminhano.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/caradetonto.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/carro.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/carropart2.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+   <div class="swiper-slide">
+        <img src="./img/chadepanela.jpg"
+             onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/encaranopedra.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/enforcanoeu.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/festanseiaaond.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/locura.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/nuca.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/piranha.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/praia.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/showmuz.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/ultimafoto.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+    <div class="swiper-slide">
+        <img src="./img/veio.jpg"
+            onclick="abrirFoto(this.src)">
+    </div>
+</div>
+</section>
+
+
+<audio id="musica" src="./img/arlindamulher.mp3"></audio>
+
+<div id="modalFoto" class="modal">
+    <span onclick="fecharFoto()">&times;</span>
+    <img id="fotoGrande">
+</div>
+
+<section class="final-netflix">
+    <h2>Renovar assinatura?</h2>
+
+    <p>
+        Deseja continuar assistindo esta linda história de amor?
+    </p>
+
+    <button id="renovar">
+        SIM, PARA SEMPRE ❤️
+    </button>
+</section>
+
+
+<footer class="descricao">
+2026 - Feliz dia dos namorados Paixão!
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+
+            loop: true,
+            autoplay:{
+                delay: 2500,
+                disabledOnInteraction: false
+            },
+            slidesPerView:2,
+            spaceBetween:10,
+            loop:true,
+            breakpoints:{
+                600:{
+                    loop:true,
+                    slidesPerView:3,
+                    spaceBetween:15,
+                },
+                900:{
+                    loop:true,
+                    slidesPerView: 4,
+                    spaceBetween: 40,
+                }
+            }
+
+            });
+    </script>
+</body>
+</html>
